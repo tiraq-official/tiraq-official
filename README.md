@@ -45,6 +45,7 @@
 
 <div align="center">
 
+[![@tiraq-official's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=tiraq-official&theme=1)](https://git-wrapped.com/2026/tiraq-official)
 <img height="160" src="./profile/stats.svg" alt="GitHub stats" />
 <img height="160" src="./profile/top-langs.svg" alt="Top languages" />
 
